@@ -1,0 +1,108 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "password": "alice123",
+      "token": "tok-alice-a1b2c3"
+    },
+    {
+      "id": "2",
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "password": "bob123",
+      "token": "tok-bob-d4e5f6"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "6",
+      "title": "Migrate dashboard to standalone components",
+      "status": "todo",
+      "priority": "high",
+      "userId": 2,
+      "createdAt": "2026-05-18T12:00:00.000Z",
+      "updatedAt": "2026-05-21T10:11:39.268Z"
+    },
+    {
+      "id": "7",
+      "title": "Review pull requests",
+      "status": "in-progress",
+      "priority": "medium",
+      "userId": 2,
+      "createdAt": "2026-05-18T13:45:00.000Z",
+      "updatedAt": "2026-05-21T10:11:46.783Z"
+    },
+    {
+      "id": "8",
+      "title": "Performance audit — initial load time",
+      "status": "todo",
+      "priority": "low",
+      "userId": 2,
+      "createdAt": "2026-05-19T09:00:00.000Z",
+      "updatedAt": "2026-05-21T10:11:41.481Z"
+    },
+    {
+      "userId": 1,
+      "title": "2333",
+      "description": "2333",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-05-21T09:46:54.699Z",
+      "updatedAt": "2026-05-21T10:10:32.685Z",
+      "id": "2aGf5FIU90g"
+    },
+    {
+      "userId": 1,
+      "title": "888",
+      "description": "666",
+      "priority": "high",
+      "status": "done",
+      "createdAt": "2026-05-21T09:51:34.691Z",
+      "updatedAt": "2026-05-21T10:11:01.298Z",
+      "id": "seLj3iuP5Jg"
+    },
+    {
+      "userId": 2,
+      "title": "bpob1",
+      "description": "bpob1",
+      "priority": "high",
+      "status": "todo",
+      "createdAt": "2026-05-21T09:53:19.580Z",
+      "updatedAt": "2026-05-21T10:11:40.606Z",
+      "id": "_J0zKnvixlg"
+    },
+    {
+      "userId": 1,
+      "title": "qwe",
+      "description": "qwe",
+      "priority": "low",
+      "status": "in-progress",
+      "createdAt": "2026-05-21T10:08:03.340Z",
+      "updatedAt": "2026-05-21T10:10:58.546Z",
+      "id": "vCWMunSkD50"
+    },
+    {
+      "userId": 1,
+      "title": "wer",
+      "description": "wer",
+      "priority": "medium",
+      "status": "in-progress",
+      "createdAt": "2026-05-21T10:08:42.563Z",
+      "updatedAt": "2026-05-21T10:10:24.408Z",
+      "id": "n-KT68ZuFs4"
+    },
+    {
+      "userId": 2,
+      "title": "גכדגכדגכ",
+      "description": "דגכ דגכ דגכ דגכ",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-05-21T10:11:32.872Z",
+      "updatedAt": "2026-05-21T10:11:42.694Z",
+      "id": "MyBjw3bF388"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

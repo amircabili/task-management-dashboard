@@ -1,0 +1,33 @@
+html,
+body {
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  direction: rtl;
+  background-color: var(--ds-bg);
+  color: var(--ds-text);
+  font-family: var(--ds-font-family);
+  line-height: var(--ds-line-height-body);
+}
+
+:lang(he),
+:lang(en) {
+  font-family: var(--ds-font-family);
+}
+
+[dir='auto'] {
+  unicode-bidi: plaintext;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: var(--ds-font-family);
+}

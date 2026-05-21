@@ -1,0 +1,62 @@
+.task-card {
+  border-radius: 12px;
+  border: 1px solid var(--ds-border);
+  box-shadow: none;
+}
+
+mat-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.25rem;
+}
+
+mat-card-title {
+  font-family: var(--ds-font-family);
+  font-size: var(--ds-font-size-lg);
+  font-weight: var(--ds-font-weight-medium);
+  line-height: var(--ds-line-height-body);
+}
+
+mat-card-content p {
+  margin: 0;
+  min-height: 38px;
+  color: #979088;
+  font-family: var(--ds-font-family);
+  border-top: 1px dashed #e6ded2;
+  padding-top: 0.7rem;
+  line-height: var(--ds-line-height-body);
+}
+
+mat-card-title,
+mat-card-content p {
+  text-align: start;
+}
+
+.dates-row {
+  margin-top: 0.65rem;
+  display: grid;
+  gap: 0.25rem;
+  color: #8f8a82;
+  font-size: var(--ds-font-size-xs);
+}
+
+mat-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-top: 1px solid #efe8dd;
+  padding-top: 0.45rem;
+}
+
+.priority-pill {
+  color: #8f6e46;
+  font-size: var(--ds-font-size-xs);
+  display: inline-flex;
+  align-items: center;
+}
+
+mat-form-field {
+  width: 120px;
+  margin-inline-end: auto;
+}

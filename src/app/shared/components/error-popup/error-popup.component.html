@@ -1,0 +1,15 @@
+<button class="close-btn" mat-icon-button type="button" (click)="close()" aria-label="סגירה">
+  <mat-icon>close</mat-icon>
+</button>
+
+<h2 mat-dialog-title>{{ data.title }}</h2>
+
+<mat-dialog-content>
+  <p class="error-message">{{ data.message }}</p>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+  <button mat-flat-button color="primary" type="button" (click)="close()">
+    הבנתי
+  </button>
+</mat-dialog-actions>

@@ -1,0 +1,22 @@
+<section class="column">
+  <header class="column-header">
+    <div class="column-meta">
+      <h3>{{ title() }}</h3>
+      <span class="count-badge">{{ tasks().length }}</span>
+    </div>
+    <span class="column-mark" aria-hidden="true">+</span>
+  </header>
+
+  <div class="task-list">
+    @for (task of tasks(); track task.id) {
+      <app-task-card
+        [task]="task"
+        (statusChanged)="onStatusChange(task.id, $event)"
+        (editClicked)="editClicked.emit(task)"
+        (deleteClicked)="deleteClicked.emit(task.id)"
+      />
+    } @empty {
+      <p class="empty-text">אין משימות בעמודה זו</p>
+    }
+  </div>
+</section>

@@ -1,0 +1,53 @@
+.column {
+  background: var(--ds-surface);
+  border: 1px solid var(--ds-border);
+  border-radius: var(--ds-radius-md);
+  padding: 0.75rem 0.75rem 1rem;
+  min-height: 560px;
+}
+
+.column-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.6rem;
+}
+
+.column-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: var(--ds-font-size-md);
+  font-weight: var(--ds-font-weight-semibold);
+}
+
+.count-badge {
+  min-width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #efeadf;
+  color: #836f49;
+  font-size: var(--ds-font-size-xs);
+  display: inline-grid;
+  place-items: center;
+}
+
+.column-mark {
+  color: #7a776f;
+  font-size: var(--ds-font-size-lg);
+}
+
+.task-list {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.empty-text {
+  color: #5f6368;
+  text-align: center;
+  margin-top: 1.5rem;
+}

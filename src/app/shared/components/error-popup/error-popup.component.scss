@@ -1,0 +1,25 @@
+:host {
+  display: block;
+}
+
+.close-btn {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  color: #7d7a73;
+}
+
+h2[mat-dialog-title] {
+  margin-top: 0.25rem;
+  font-family: var(--ds-font-family);
+  font-size: var(--ds-font-size-xl);
+  font-weight: var(--ds-font-weight-medium);
+  line-height: var(--ds-line-height-tight);
+}
+
+.error-message {
+  margin: 0;
+  white-space: pre-line;
+  line-height: var(--ds-line-height-body);
+  color: #2f2f2d;
+}

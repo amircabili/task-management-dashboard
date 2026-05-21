@@ -1,0 +1,78 @@
+<section class="login-layout">
+  <div class="login-pane">
+    <mat-card class="login-card">
+      <h1>ברוך שובך</h1>
+      <p class="subtitle">התחבר למרחב העבודה שלך.</p>
+
+      <form (submit)="submitForm(); $event.preventDefault()" class="login-form">
+        <mat-form-field appearance="outline">
+          <mat-label>דוא״ל</mat-label>
+          <input
+            matInput
+            dir="auto"
+            autocomplete="email"
+            [formField]="loginForm.email"
+            placeholder="alice@example.com"
+          />
+          @if (loginForm.email().touched() && loginForm.email().invalid()) {
+            <mat-error>נא להזין אימייל תקין</mat-error>
+          }
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>סיסמה</mat-label>
+          <input
+            matInput
+            dir="auto"
+            autocomplete="current-password"
+            [type]="hidePassword() ? 'password' : 'text'"
+            [formField]="loginForm.password"
+          />
+          <button
+            mat-icon-button
+            matSuffix
+            type="button"
+            (click)="togglePasswordVisibility()"
+            [attr.aria-label]="hidePassword() ? 'הצג סיסמה' : 'הסתר סיסמה'"
+          >
+            <mat-icon>{{ hidePassword() ? 'visibility' : 'visibility_off' }}</mat-icon>
+          </button>
+          @if (loginForm.password().touched() && loginForm.password().invalid()) {
+            <mat-error>סיסמה חייבת להכיל לפחות 4 תווים</mat-error>
+          }
+        </mat-form-field>
+
+        <button
+          class="login-submit"
+          mat-flat-button
+          color="primary"
+          type="submit"
+          [disabled]="isLoading()"
+        >
+          @if (isLoading()) {
+            <mat-spinner diameter="18"></mat-spinner>
+          } @else {
+            התחברות
+            <span>←</span>
+          }
+        </button>
+      </form>
+    </mat-card>
+  </div>
+
+  <aside class="hero-pane">
+    <header class="hero-header">
+      <div class="ds-brand"><span class="ds-brand-dot">•</span>stack</div>
+    </header>
+
+    <div class="hero-content">
+      <p class="hero-kicker">ניהול משימות, פשוט</p>
+      <h2>תכנן את העבודה.<br />ואז <span>בצע</span> אותה.</h2>
+      <p class="hero-description">
+        לוח קטן וממוקד להעברת משימות מרעיון להשלמה. התחבר כדי להתחיל.
+      </p>
+    </div>
+
+    <footer class="hero-footer">Stack 2026 &copy; · פרטיות · תנאים</footer>
+  </aside>
+</section>

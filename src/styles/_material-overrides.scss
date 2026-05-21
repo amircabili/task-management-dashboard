@@ -1,0 +1,79 @@
+.mat-mdc-button-base,
+.mat-mdc-form-field,
+.mat-mdc-dialog-container,
+.mat-typography,
+.mat-typography h1,
+.mat-typography h2,
+.mat-typography h3,
+.mat-typography h4,
+.mat-typography h5,
+.mat-typography h6,
+.mat-typography p {
+  font-family: var(--ds-font-family);
+}
+
+:root {
+  --mat-sys-brand-font: var(--ds-font-family);
+  --mat-sys-plain-font: var(--ds-font-family);
+  --mat-sys-body-large-font: var(--ds-font-family);
+  --mat-sys-body-medium-font: var(--ds-font-family);
+  --mat-sys-body-small-font: var(--ds-font-family);
+  --mat-sys-display-large-font: var(--ds-font-family);
+  --mat-sys-display-medium-font: var(--ds-font-family);
+  --mat-sys-display-small-font: var(--ds-font-family);
+  --mat-sys-headline-large-font: var(--ds-font-family);
+  --mat-sys-headline-medium-font: var(--ds-font-family);
+  --mat-sys-headline-small-font: var(--ds-font-family);
+  --mat-sys-label-large-font: var(--ds-font-family);
+  --mat-sys-label-medium-font: var(--ds-font-family);
+  --mat-sys-label-small-font: var(--ds-font-family);
+  --mat-sys-title-large-font: var(--ds-font-family);
+  --mat-sys-title-medium-font: var(--ds-font-family);
+  --mat-sys-title-small-font: var(--ds-font-family);
+  --mat-card-subtitle-text-font: var(--ds-font-family);
+  --mat-card-title-text-font: var(--ds-font-family);
+  --mat-dialog-subhead-font: var(--ds-font-family);
+  --mat-dialog-supporting-text-font: var(--ds-font-family);
+  --mat-form-field-container-text-font: var(--ds-font-family);
+  --mat-form-field-outlined-label-text-font: var(--ds-font-family);
+  --mat-select-trigger-text-font: var(--ds-font-family);
+  --mat-option-label-text-font: var(--ds-font-family);
+  --mat-button-filled-label-text-font: var(--ds-font-family);
+  --mat-button-text-label-text-font: var(--ds-font-family);
+  --mat-button-outlined-label-text-font: var(--ds-font-family);
+}
+
+.mat-icon,
+.material-icons {
+  direction: ltr;
+  font-family: var(--ds-font-family-icon) !important;
+  font-feature-settings: 'liga';
+  font-style: normal;
+  font-weight: normal;
+  letter-spacing: normal;
+  line-height: 1;
+  text-transform: none;
+  white-space: nowrap;
+  word-wrap: normal;
+}
+
+.mat-mdc-dialog-container .mdc-dialog__surface {
+  border-radius: var(--ds-radius-lg) !important;
+  box-shadow: var(--ds-shadow) !important;
+}
+
+.mat-mdc-unelevated-button.mat-primary {
+  --mat-button-filled-container-color: var(--ds-primary);
+}
+
+.mat-mdc-unelevated-button.mat-primary:hover {
+  --mat-button-filled-container-color: var(--ds-primary-strong);
+}
+
+.mat-mdc-form-field {
+  width: 100%;
+}
+
+.mat-mdc-form-field-subscript-wrapper {
+  display: none;
+}

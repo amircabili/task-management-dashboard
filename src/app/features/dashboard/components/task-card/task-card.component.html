@@ -1,0 +1,33 @@
+<mat-card class="task-card">
+  <mat-card-header>
+    <mat-card-title dir="auto">{{ task().title }}</mat-card-title>
+    <span class="priority-pill">
+      {{ priorityLabels[task().priority] }} <span class="ds-dot {{ task().priority }}"></span>
+    </span>
+  </mat-card-header>
+
+  <mat-card-content>
+    <p dir="auto">{{ task().description || '---' }}</p>
+    <div class="dates-row">
+      <span>נוצר: {{ formatDate(task().createdAt) }}</span>
+      <span>עודכן: {{ formatDate(task().updatedAt) }}</span>
+    </div>
+  </mat-card-content>
+
+  <mat-card-actions align="end">
+    <button mat-icon-button type="button" (click)="editClicked.emit()" aria-label="עריכה">
+      <mat-icon>edit</mat-icon>
+    </button>
+    <button mat-icon-button type="button" (click)="deleteClicked.emit()" aria-label="מחיקה">
+      <mat-icon>delete_outline</mat-icon>
+    </button>
+
+    <mat-form-field subscriptSizing="dynamic" appearance="outline">
+      <mat-select [value]="task().status" (selectionChange)="onStatusChange($event.value)">
+        @for (status of statuses; track status) {
+          <mat-option [value]="status">{{ statusLabels[status] }}</mat-option>
+        }
+      </mat-select>
+    </mat-form-field>
+  </mat-card-actions>
+</mat-card>

@@ -1,0 +1,51 @@
+<button class="close-button" mat-icon-button type="button" (click)="close()" aria-label="סגירה">
+  <mat-icon>close</mat-icon>
+</button>
+
+<h2 mat-dialog-title>{{ data.mode === 'create' ? 'משימה חדשה' : 'עריכת משימה' }}</h2>
+
+<form (submit)="submitForm(); $event.preventDefault()">
+  <mat-dialog-content>
+    <div class="dialog-form">
+      <mat-form-field appearance="outline">
+        <mat-label>כותרת</mat-label>
+        <input matInput dir="auto" [formField]="taskForm.title" />
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>תיאור - אופציונלי</mat-label>
+        <textarea matInput dir="auto" rows="3" [formField]="taskForm.description"></textarea>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>סטטוס</mat-label>
+        <mat-select [formField]="taskForm.status">
+          @for (status of statuses; track status[0]) {
+            <mat-option [value]="status[0]">{{ status[1] }}</mat-option>
+          }
+        </mat-select>
+      </mat-form-field>
+
+      <div class="priority-row">
+        <span>עדיפות</span>
+        @for (priority of priorities; track priority[0]) {
+          <button
+            class="ds-pill"
+            [class.is-active]="activePriority() === priority[0]"
+            type="button"
+            (click)="setPriority(priority[0])"
+          >
+            {{ priority[1] }} <span class="ds-dot {{ priority[0] }}"></span>
+          </button>
+        }
+      </div>
+    </div>
+  </mat-dialog-content>
+
+  <mat-dialog-actions align="end">
+    <button mat-button type="button" (click)="close()">ביטול</button>
+    <button mat-flat-button color="primary" type="submit">
+      {{ data.mode === 'create' ? 'צור משימה' : 'שמור שינויים' }}
+    </button>
+  </mat-dialog-actions>
+</form>

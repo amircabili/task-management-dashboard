@@ -1,0 +1,51 @@
+.ds-brand {
+  font-size: var(--ds-font-size-xl);
+  font-weight: var(--ds-font-weight-regular);
+  letter-spacing: var(--ds-letter-spacing-tight);
+}
+
+.ds-brand-dot {
+  color: var(--ds-primary);
+  margin-inline-end: 0.2rem;
+}
+
+.ds-pill {
+  border: 1px solid var(--ds-border);
+  background: #fff;
+  border-radius: 999px;
+  min-height: 34px;
+  padding: 0.35rem 0.95rem;
+  font-size: var(--ds-font-size-sm);
+  color: var(--ds-text-soft);
+  transition: 120ms ease-in-out;
+}
+
+.ds-pill.is-active {
+  background: #1f1f1d;
+  color: #fff;
+  border-color: #1f1f1d;
+}
+
+.ds-pill:hover {
+  border-color: #cfc8bd;
+}
+
+.ds-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  display: inline-block;
+  margin-inline-start: 0.35rem;
+}
+
+.ds-dot.high {
+  background: var(--ds-danger);
+}
+
+.ds-dot.medium {
+  background: var(--ds-warning);
+}
+
+.ds-dot.low {
+  background: var(--ds-success);
+}

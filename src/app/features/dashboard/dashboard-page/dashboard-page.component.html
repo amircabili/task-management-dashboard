@@ -1,0 +1,86 @@
+<header class="dashboard-header">
+  <div class="ds-shell header-content">
+    <div class="left-actions">
+      <div class="avatar">{{ sessionName() ? sessionName()[0] : 'U' }}</div>
+      <button
+        class="new-task-button"
+        mat-flat-button
+        color="primary"
+        type="button"
+        (click)="openCreateDialog()"
+        [disabled]="isMutating()"
+      >
+        משימה חדשה +
+      </button>
+    </div>
+
+    <div class="title-wrap">
+      <h1>לוח</h1>
+      <p>{{ filteredTasksLabel() }}</p>
+    </div>
+
+    <div class="brand-wrap">
+      <button mat-button class="logout-button" type="button" (click)="logout()">יציאה</button>
+      <div class="ds-brand"><span class="ds-brand-dot">•</span>stack</div>
+    </div>
+  </div>
+</header>
+
+<section class="dashboard-content ds-shell">
+  <div class="filters-row">
+    <mat-form-field appearance="outline" class="search-field">
+      <input
+        matInput
+        dir="auto"
+        [value]="searchText()"
+        (input)="onSearchInput($event)"
+        placeholder="חיפוש משימות..."
+      />
+      <mat-icon matSuffix>search</mat-icon>
+    </mat-form-field>
+
+    <div class="priority-wrap">
+      <span class="priority-label">עדיפות</span>
+      <button
+        class="ds-pill"
+        [class.is-active]="activePriority() === 'all'"
+        type="button"
+        (click)="setPriorityFilter('all')"
+      >
+        הכל
+      </button>
+      @for (priority of priorityOptions; track priority[0]) {
+        <button
+          class="ds-pill"
+          [class.is-active]="activePriority() === priority[0]"
+          type="button"
+          (click)="setPriorityFilter(priority[0])"
+        >
+          {{ priority[1] }} <span class="ds-dot {{ priority[0] }}"></span>
+        </button>
+      }
+    </div>
+  </div>
+
+  @if (isLoading()) {
+    <p class="state-message">טוען משימות...</p>
+  } @else if (!hasTasks()) {
+    <p class="state-message">אין משימות עדיין. אפשר להתחיל ביצירת משימה חדשה.</p>
+  } @else {
+    @defer (when !isLoading() && hasTasks()) {
+      <div class="columns-grid">
+        @for (column of columnConfigs; track column.key) {
+          <app-task-column
+            [title]="column.title"
+            [tasks]="tasksByColumn()[column.key]"
+            (statusChanged)="onStatusChanged($event)"
+            (editClicked)="editTask($event)"
+            (deleteClicked)="onDelete($event)"
+          />
+        }
+      </div>
+    } @placeholder {
+      <p class="state-message">טוען עמודות...</p>
+    }
+  }
+</section>

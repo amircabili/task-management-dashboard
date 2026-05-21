@@ -1,0 +1,36 @@
+:root {
+  --ds-bg: #f6f5f2;
+  --ds-surface: #f9f8f5;
+  --ds-surface-soft: #f0ece6;
+  --ds-card: #ffffff;
+  --ds-border: #e7e2da;
+  --ds-text: #1f1f1d;
+  --ds-text-soft: #75726c;
+  --ds-primary: #eb660d;
+  --ds-primary-strong: #d65a09;
+  --ds-success: #6f8a2f;
+  --ds-warning: #c89b2f;
+  --ds-danger: #cf5a34;
+  --ds-shadow: 0 10px 30px rgba(34, 30, 23, 0.08);
+  --ds-radius-sm: 10px;
+  --ds-radius-md: 14px;
+  --ds-radius-lg: 18px;
+  --ds-font-family-hebrew: "Rubik", "Assistant", sans-serif;
+  --ds-font-family-latin: "Inter", "Rubik", Roboto, "Helvetica Neue", sans-serif;
+  --ds-font-family: var(--ds-font-family-latin), var(--ds-font-family-hebrew);
+  --ds-font-family-icon: "Material Icons";
+  --ds-font-size-xs: 0.75rem;
+  --ds-font-size-sm: 0.85rem;
+  --ds-font-size-md: 1rem;
+  --ds-font-size-lg: 1.05rem;
+  --ds-font-size-xl: 2rem;
+  --ds-font-size-login-title: 2.2rem;
+  --ds-font-size-hero: clamp(2rem, 3.3vw, 3.5rem);
+  --ds-font-weight-regular: 400;
+  --ds-font-weight-medium: 500;
+  --ds-font-weight-semibold: 600;
+  --ds-line-height-tight: 1.2;
+  --ds-line-height-body: 1.5;
+  --ds-line-height-relaxed: 1.7;
+  --ds-letter-spacing-tight: -0.02em;
+}
